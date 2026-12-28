@@ -3,7 +3,7 @@ name: TranslateFIN V4 Engine
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 5 * * 1-6'
+    - cron: '35 4 * * 1-6'
 
 jobs:
   generate-reports:
