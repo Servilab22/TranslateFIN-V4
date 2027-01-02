@@ -307,11 +307,11 @@ def main():
                 "consensus_summary": consensus_text,
                 "agreement_pct": agreement,
                 "sources_json": sources,
-            }
-           upsert_supabase(row)
-           saved_count += 1
-           print(f"[{saved_count}] Salvato {ticker} con successo!")
-           time.sleep(2.5)
+                       }
+            upsert_supabase(row)
+            saved_count += 1
+            print(f"[{saved_count}] Salvato {ticker} con successo!")
+            time.sleep(2.5)
         except Exception as e:
             print(f"Errore su {ticker}: {e}")
         time.sleep(9)
